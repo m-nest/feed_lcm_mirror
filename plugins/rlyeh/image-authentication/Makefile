@@ -3,13 +3,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=image-authentication
-PKG_VERSION:=v0.1.2
+PKG_VERSION:=dev_PCF-2279
 SHORT_DESCRIPTION:=Rlyeh OCI image authentication plugin
 
-PKG_SOURCE:=image-authentication-v0.1.2.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/rlyeh/image-authentication/-/archive/v0.1.2
-PKG_HASH:=d21ef95d11d66a81842669339c5d9f281a7d81d43015b420364fc917e7cd788e
-PKG_BUILD_DIR:=$(BUILD_DIR)/image-authentication-v0.1.2
+PKG_SOURCE_PROTO:=git
+PKG_SOURCE_VERSION:=dev_PCF-2279
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/lcm/plugins/rlyeh/image-authentication.git
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
